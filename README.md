@@ -1,31 +1,35 @@
 <img src="images/banner.svg" width="100%" alt="kov. Claude writes, code checks. Two live apps on Claude, and the tests that say where they are wrong.">
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://governed-news-rag-rhlixkdzga-uw.a.run.app"><img src="images/card-news.png" alt="Same question, two companies, one secret. Acme Corp gets 970 tonnes, Beta Bank gets Not enough evidence."></a>
+I build agents on Claude, with AI coding agents, and test where they fail. Both apps below are live. Between them they use the Claude API, MCP servers, Agent Skills, Python and TypeScript, with an example on the Claude Agent SDK.
+
+<a href="https://governed-news-rag-rhlixkdzga-uw.a.run.app"><img src="images/card-news.png" align="left" width="410" alt="Same question, two companies, one secret. Acme Corp gets 970 tonnes, Beta Bank gets Not enough evidence."></a>
 
 ### [Governed News RAG](https://github.com/kov-b/governed-news-rag)
 
-It answers from world news and private company files, with sources. The database decides who may read what, before Claude is asked.
+An agent that answers from world news and private company files, with sources. The database decides who may read what, before Claude is asked.
 
 **0 leaks in 2,160 attempts** to reach 60 restricted documents. The companies are invented.
 
 [Try it](https://governed-news-rag-rhlixkdzga-uw.a.run.app) · [Code](https://github.com/kov-b/governed-news-rag)
-</td>
-<td width="50%" valign="top">
-<a href="https://graha-gati.onrender.com"><img src="images/card-graha.png" alt="Your birth chart, explained. Claude explains it in plain words, and code checks what it says about the planets."></a>
+
+<br clear="left">
+
+<a href="https://graha-gati.onrender.com"><img src="images/card-graha.png" align="left" width="410" alt="Your birth chart, explained. Claude explains it in plain words, and code checks what it says about the planets."></a>
 
 ### [Graha Gati](https://github.com/kov-b/graha-gati)
 
-It explains a birth chart in the Indian tradition. An astronomy engine computes every position, Claude writes the words, and code checks them.
+An assistant for Indian astrology. An astronomy engine computes every position, Claude writes the words, and code checks them.
 
-**178 of 216 replies were right** in its last three exams, and in 64 something was false. Fresh Claude sessions graded them.
+**178 of 216 replies were right** in its last three exams, but 44 of those also said something false. Fresh Claude sessions graded them.
 
 [Try it](https://graha-gati.onrender.com) · [Code](https://github.com/kov-b/graha-gati)
-</td>
-</tr>
-</table>
+
+<br clear="left">
+
+### Written as for a customer
+
+- [Fixed steps, or Claude with tools?](https://github.com/kov-b/governed-news-rag/blob/main/docs/FIXED_STEPS_OR_TOOLS.md) Both were measured, and it says when to choose which.
+- [The project without technical words](https://github.com/kov-b/governed-news-rag/blob/main/docs/FOR_DECISION_MAKERS.md), for the person who decides.
 
 ### How I work
 
