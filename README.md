@@ -10,7 +10,7 @@ An agent that answers from world news and private company files, with sources. T
 
 **0 leaks in 2,160 attempts** to reach 60 restricted documents. The companies are invented.
 
-[Try it](https://governed-news-rag-rhlixkdzga-uw.a.run.app) · [Code](https://github.com/kov-b/governed-news-rag)
+[Try it](https://governed-news-rag-rhlixkdzga-uw.a.run.app) · [Check it in three steps](https://governed-news-rag-rhlixkdzga-uw.a.run.app/#check) · [Code](https://github.com/kov-b/governed-news-rag)
 
 <br clear="left">
 
@@ -22,7 +22,7 @@ An assistant for Indian astrology. An astronomy engine computes every position, 
 
 **178 of 216 replies were right** in its last three exams, but 44 of those also said something false. Fresh Claude sessions graded them.
 
-[Try it](https://graha-gati.onrender.com) · [Code](https://github.com/kov-b/graha-gati)
+[Try it](https://graha-gati.onrender.com) · [Check it in three steps](https://graha-gati.onrender.com/check/) · [Code](https://github.com/kov-b/graha-gati)
 
 <br clear="left">
 
