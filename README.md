@@ -18,7 +18,7 @@ An agent that answers from world news and private company files, with sources. T
 
 ### [Graha Gati](https://github.com/kov-b/graha-gati)
 
-A workbench for Vedic astrology: the sky to the second of arc, sixteen charts of a birth, periods, strengths and the almanac, every table to take along. In it an AI that can't get away with inventing a planet: an engine decides every fact, Claude writes the words, and code compares the two.
+A workbench for Vedic astrology, with every table to take along, and an AI that can't get away with inventing a planet: an engine decides every fact, Claude writes the words, and code compares the two.
 
 **178 of 216 replies were right** in its last three exams, but 44 of those also said something false. Fresh Claude sessions graded them.
 
