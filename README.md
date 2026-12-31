@@ -1,8 +1,8 @@
-<picture><source media="(max-width: 600px)" srcset="images/banner-phone.svg"><img src="images/banner.svg" width="100%" alt="kov, AI engineer. Agents on Claude, retrieval that keeps secrets, and evaluations that show where a system fails. Access rules come first, then Claude, then code checks that send a wrong answer back once, then the answer with its sources."></picture>
+<picture><source media="(max-width: 600px)" srcset="images/banner-phone-2027.svg"><img src="images/banner-2027.svg" width="100%" alt="kov, AI engineer. Agents on Claude, retrieval that keeps secrets, and evaluations that show where a system fails. Access rules come first, then Claude, then code checks that send a wrong answer back once, then the answer with its sources."></picture>
 
 I build AI applications on Claude, from the database to the browser: agents with tools, search that respects who may read what, and evaluations that show where a system fails. Both projects below are live and open source. I set the goals and the rules, and work with AI coding agents.
 
-<picture><source media="(max-width: 600px)" srcset="images/numbers-phone.svg"><img src="images/numbers.svg" width="100%" alt="2 live applications. 8,161 automatic tests. 0 leaks in 2,160 attempts. 0 of 2,160 answers betray a secret file."></picture>
+<picture><source media="(max-width: 600px)" srcset="images/numbers-phone-2027.svg"><img src="images/numbers-2027.svg" width="100%" alt="2 live applications. 8,161 automatic tests. 0 leaks in 2,160 attempts. 0 of 2,160 answers betray a secret file."></picture>
 
 ## Projects
 
