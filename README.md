@@ -8,7 +8,7 @@ I build agents on Claude, with AI coding agents, and test where they fail. Both 
 
 An agent that answers from world news and private company files, with sources. The database decides who may read what, before Claude is asked.
 
-**0 leaks in 2,160 attempts** to reach 60 restricted documents. Behind it: 50,997 real news events, 1,424 tests in Python and 53 in a browser, and 855 questions written to find where it fails.
+**0 leaks in 2,160 attempts** to reach 60 restricted documents. Behind it: 50,997 real news events, 1,428 tests in Python and 53 in a browser, and 855 questions written to find where it fails.
 
 It keeps nothing you type. The companies are invented.
 
